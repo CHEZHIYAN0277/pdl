@@ -1,0 +1,452 @@
+[
+  {
+    "disease": "Hypertension",
+    "aliases": ["high blood pressure", "hbp", "elevated blood pressure", "hypertensive"],
+    "medicines": [
+      {
+        "name": "Amlodipine",
+        "category": "Calcium Channel Blocker",
+        "use": "Relaxes blood vessels to lower blood pressure",
+        "side_effects": ["Swelling in ankles", "Dizziness", "Flushing"]
+      },
+      {
+        "name": "Lisinopril",
+        "category": "ACE Inhibitor",
+        "use": "Prevents blood vessel constriction to reduce blood pressure",
+        "side_effects": ["Dry cough", "Dizziness", "Headache"]
+      },
+      {
+        "name": "Losartan",
+        "category": "ARB (Angiotensin Receptor Blocker)",
+        "use": "Blocks angiotensin to relax blood vessels",
+        "side_effects": ["Dizziness", "Back pain", "Fatigue"]
+      },
+      {
+        "name": "Metoprolol",
+        "category": "Beta-Blocker",
+        "use": "Slows heart rate and reduces blood pressure",
+        "side_effects": ["Fatigue", "Cold hands", "Dizziness"]
+      },
+      {
+        "name": "Hydrochlorothiazide",
+        "category": "Diuretic",
+        "use": "Removes excess salt and water to lower blood pressure",
+        "side_effects": ["Frequent urination", "Low potassium", "Dizziness"]
+      }
+    ]
+  },
+  {
+    "disease": "Heart Failure",
+    "aliases": ["congestive heart failure", "chf", "weak heart", "heart not pumping well"],
+    "medicines": [
+      {
+        "name": "Enalapril",
+        "category": "ACE Inhibitor",
+        "use": "Reduces strain on the heart by lowering blood pressure",
+        "side_effects": ["Dry cough", "Dizziness", "Elevated potassium"]
+      },
+      {
+        "name": "Carvedilol",
+        "category": "Beta-Blocker",
+        "use": "Slows heart rate and reduces heart workload",
+        "side_effects": ["Dizziness", "Fatigue", "Low blood pressure"]
+      },
+      {
+        "name": "Furosemide",
+        "category": "Loop Diuretic",
+        "use": "Removes excess fluid to reduce swelling and breathing difficulty",
+        "side_effects": ["Dehydration", "Low potassium", "Dizziness"]
+      },
+      {
+        "name": "Spironolactone",
+        "category": "Aldosterone Antagonist",
+        "use": "Reduces fluid retention while preserving potassium",
+        "side_effects": ["High potassium", "Breast tenderness", "Dizziness"]
+      },
+      {
+        "name": "Sacubitril/Valsartan",
+        "category": "ARNI (Angiotensin Receptor-Neprilysin Inhibitor)",
+        "use": "Reduces strain on the heart and improves heart function",
+        "side_effects": ["Low blood pressure", "Dizziness", "Cough"]
+      }
+    ]
+  },
+  {
+    "disease": "Arrhythmia",
+    "aliases": ["irregular heartbeat", "heart rhythm disorder", "abnormal heart rhythm", "irregular heart rhythm"],
+    "medicines": [
+      {
+        "name": "Amiodarone",
+        "category": "Antiarrhythmic",
+        "use": "Stabilises heart rhythm in various types of arrhythmias",
+        "side_effects": ["Thyroid problems", "Lung toxicity", "Skin sensitivity"]
+      },
+      {
+        "name": "Flecainide",
+        "category": "Antiarrhythmic",
+        "use": "Controls abnormal heart rhythms by slowing electrical signals",
+        "side_effects": ["Dizziness", "Blurred vision", "Tremor"]
+      },
+      {
+        "name": "Metoprolol",
+        "category": "Beta-Blocker",
+        "use": "Controls heart rate in various arrhythmias",
+        "side_effects": ["Fatigue", "Cold hands", "Dizziness"]
+      },
+      {
+        "name": "Diltiazem",
+        "category": "Calcium Channel Blocker",
+        "use": "Slows heart rate in supraventricular arrhythmias",
+        "side_effects": ["Constipation", "Dizziness", "Headache"]
+      }
+    ]
+  },
+  {
+    "disease": "Angina",
+    "aliases": ["chest pain from heart", "angina pectoris", "stable angina", "unstable angina"],
+    "medicines": [
+      {
+        "name": "Nitroglycerin",
+        "category": "Nitrate",
+        "use": "Relaxes coronary arteries to relieve chest pain quickly",
+        "side_effects": ["Headache", "Dizziness", "Flushing"]
+      },
+      {
+        "name": "Isosorbide Mononitrate",
+        "category": "Long-acting Nitrate",
+        "use": "Prevents angina episodes by keeping coronary arteries dilated",
+        "side_effects": ["Headache", "Dizziness", "Low blood pressure"]
+      },
+      {
+        "name": "Atenolol",
+        "category": "Beta-Blocker",
+        "use": "Reduces heart rate and oxygen demand to prevent angina",
+        "side_effects": ["Fatigue", "Cold extremities", "Dizziness"]
+      },
+      {
+        "name": "Amlodipine",
+        "category": "Calcium Channel Blocker",
+        "use": "Relaxes blood vessels to improve blood flow to the heart",
+        "side_effects": ["Swelling in ankles", "Dizziness", "Flushing"]
+      }
+    ]
+  },
+  {
+    "disease": "High Cholesterol",
+    "aliases": ["hyperlipidemia", "high lipids", "elevated cholesterol", "dyslipidemia", "hypercholesterolemia"],
+    "medicines": [
+      {
+        "name": "Atorvastatin",
+        "category": "Statin",
+        "use": "Lowers LDL cholesterol by reducing liver production",
+        "side_effects": ["Muscle pain", "Liver enzyme elevation", "Digestive issues"]
+      },
+      {
+        "name": "Rosuvastatin",
+        "category": "Statin",
+        "use": "Potent LDL cholesterol reduction",
+        "side_effects": ["Muscle pain", "Headache", "Nausea"]
+      },
+      {
+        "name": "Ezetimibe",
+        "category": "Cholesterol Absorption Inhibitor",
+        "use": "Blocks cholesterol absorption in the intestine",
+        "side_effects": ["Diarrhoea", "Fatigue", "Muscle pain"]
+      },
+      {
+        "name": "Fenofibrate",
+        "category": "Fibrate",
+        "use": "Lowers triglycerides and raises HDL cholesterol",
+        "side_effects": ["Nausea", "Muscle pain", "Liver enzyme changes"]
+      }
+    ]
+  },
+  {
+    "disease": "Heart Attack Recovery",
+    "aliases": ["post myocardial infarction", "post mi", "after heart attack", "mi recovery", "myocardial infarction"],
+    "medicines": [
+      {
+        "name": "Aspirin",
+        "category": "Antiplatelet",
+        "use": "Prevents blood clots from forming in coronary arteries",
+        "side_effects": ["Stomach irritation", "Bleeding risk", "Bruising"]
+      },
+      {
+        "name": "Clopidogrel",
+        "category": "Antiplatelet",
+        "use": "Additional clot prevention often used with aspirin",
+        "side_effects": ["Bleeding risk", "Bruising", "Stomach upset"]
+      },
+      {
+        "name": "Metoprolol",
+        "category": "Beta-Blocker",
+        "use": "Reduces heart workload and prevents further damage",
+        "side_effects": ["Fatigue", "Cold hands", "Dizziness"]
+      },
+      {
+        "name": "Ramipril",
+        "category": "ACE Inhibitor",
+        "use": "Protects heart muscle and prevents remodelling after MI",
+        "side_effects": ["Dry cough", "Dizziness", "Elevated potassium"]
+      },
+      {
+        "name": "Atorvastatin",
+        "category": "Statin",
+        "use": "Aggressively lowers cholesterol to prevent recurrence",
+        "side_effects": ["Muscle pain", "Liver enzyme elevation", "Digestive issues"]
+      }
+    ]
+  },
+  {
+    "disease": "Atrial Fibrillation",
+    "aliases": ["afib", "a-fib", "af", "irregular pulse", "atrial fib"],
+    "medicines": [
+      {
+        "name": "Warfarin",
+        "category": "Anticoagulant",
+        "use": "Prevents blood clots that can cause stroke in AFib",
+        "side_effects": ["Bleeding risk", "Requires regular blood tests", "Bruising"]
+      },
+      {
+        "name": "Rivaroxaban",
+        "category": "Direct Oral Anticoagulant (DOAC)",
+        "use": "Prevents stroke without regular blood monitoring",
+        "side_effects": ["Bleeding risk", "Bruising", "Nausea"]
+      },
+      {
+        "name": "Apixaban",
+        "category": "Direct Oral Anticoagulant (DOAC)",
+        "use": "Stroke prevention with lower bleeding risk than warfarin",
+        "side_effects": ["Bleeding risk", "Bruising", "Nausea"]
+      },
+      {
+        "name": "Metoprolol",
+        "category": "Beta-Blocker",
+        "use": "Controls heart rate in atrial fibrillation",
+        "side_effects": ["Fatigue", "Cold hands", "Dizziness"]
+      },
+      {
+        "name": "Digoxin",
+        "category": "Cardiac Glycoside",
+        "use": "Slows heart rate and strengthens heartbeat",
+        "side_effects": ["Nausea", "Visual disturbances", "Irregular heartbeat"]
+      }
+    ]
+  },
+  {
+    "disease": "Deep Vein Thrombosis",
+    "aliases": ["dvt", "blood clot in leg", "leg clot", "venous thrombosis"],
+    "medicines": [
+      {
+        "name": "Heparin",
+        "category": "Anticoagulant",
+        "use": "Immediate clot prevention, typically given in hospital",
+        "side_effects": ["Bleeding risk", "Low platelets", "Bruising"]
+      },
+      {
+        "name": "Enoxaparin",
+        "category": "Low Molecular Weight Heparin",
+        "use": "Injectable anticoagulant for clot treatment and prevention",
+        "side_effects": ["Bleeding risk", "Injection site bruising", "Nausea"]
+      },
+      {
+        "name": "Rivaroxaban",
+        "category": "Direct Oral Anticoagulant (DOAC)",
+        "use": "Oral blood thinner for DVT treatment",
+        "side_effects": ["Bleeding risk", "Bruising", "Nausea"]
+      },
+      {
+        "name": "Warfarin",
+        "category": "Anticoagulant",
+        "use": "Long-term blood thinning to prevent recurrence",
+        "side_effects": ["Bleeding risk", "Requires regular blood tests", "Bruising"]
+      }
+    ]
+  },
+  {
+    "disease": "Peripheral Artery Disease",
+    "aliases": ["pad", "peripheral vascular disease", "pvd", "blocked arteries in legs", "poor circulation in legs"],
+    "medicines": [
+      {
+        "name": "Cilostazol",
+        "category": "Phosphodiesterase Inhibitor",
+        "use": "Improves blood flow and walking distance",
+        "side_effects": ["Headache", "Diarrhoea", "Palpitations"]
+      },
+      {
+        "name": "Clopidogrel",
+        "category": "Antiplatelet",
+        "use": "Prevents blood clots in narrowed arteries",
+        "side_effects": ["Bleeding risk", "Bruising", "Stomach upset"]
+      },
+      {
+        "name": "Atorvastatin",
+        "category": "Statin",
+        "use": "Lowers cholesterol and stabilises arterial plaques",
+        "side_effects": ["Muscle pain", "Liver enzyme elevation", "Digestive issues"]
+      }
+    ]
+  },
+  {
+    "disease": "Myocarditis",
+    "aliases": ["heart inflammation", "inflamed heart muscle", "viral myocarditis"],
+    "medicines": [
+      {
+        "name": "Ibuprofen",
+        "category": "NSAID (Anti-inflammatory)",
+        "use": "Reduces heart muscle inflammation and pain",
+        "side_effects": ["Stomach irritation", "Kidney effects", "Increased bleeding"]
+      },
+      {
+        "name": "Colchicine",
+        "category": "Anti-inflammatory",
+        "use": "Reduces inflammation and prevents recurrence",
+        "side_effects": ["Diarrhoea", "Nausea", "Abdominal pain"]
+      },
+      {
+        "name": "Enalapril",
+        "category": "ACE Inhibitor",
+        "use": "Supports heart function during recovery",
+        "side_effects": ["Dry cough", "Dizziness", "Elevated potassium"]
+      }
+    ]
+  },
+  {
+    "disease": "Pericarditis",
+    "aliases": ["inflamed pericardium", "pericardial inflammation", "heart sac inflammation"],
+    "medicines": [
+      {
+        "name": "Ibuprofen",
+        "category": "NSAID (Anti-inflammatory)",
+        "use": "First-line treatment to reduce pericardial inflammation",
+        "side_effects": ["Stomach irritation", "Kidney effects", "Increased bleeding"]
+      },
+      {
+        "name": "Colchicine",
+        "category": "Anti-inflammatory",
+        "use": "Prevents recurrence when used with NSAIDs",
+        "side_effects": ["Diarrhoea", "Nausea", "Abdominal pain"]
+      },
+      {
+        "name": "Prednisone",
+        "category": "Corticosteroid",
+        "use": "Used when NSAIDs and colchicine are ineffective",
+        "side_effects": ["Weight gain", "Mood changes", "Increased blood sugar"]
+      }
+    ]
+  },
+  {
+    "disease": "Pulmonary Hypertension",
+    "aliases": ["high blood pressure in lungs", "pulmonary arterial hypertension", "pah"],
+    "medicines": [
+      {
+        "name": "Bosentan",
+        "category": "Endothelin Receptor Antagonist",
+        "use": "Relaxes pulmonary blood vessels to reduce pressure",
+        "side_effects": ["Liver toxicity", "Anaemia", "Fluid retention"]
+      },
+      {
+        "name": "Sildenafil",
+        "category": "PDE-5 Inhibitor",
+        "use": "Dilates pulmonary arteries to improve blood flow",
+        "side_effects": ["Headache", "Flushing", "Nausea"]
+      },
+      {
+        "name": "Tadalafil",
+        "category": "PDE-5 Inhibitor",
+        "use": "Long-acting pulmonary artery relaxation",
+        "side_effects": ["Headache", "Muscle pain", "Flushing"]
+      },
+      {
+        "name": "Epoprostenol",
+        "category": "Prostacyclin",
+        "use": "Potent vasodilator for severe pulmonary hypertension",
+        "side_effects": ["Jaw pain", "Flushing", "Headache"]
+      }
+    ]
+  },
+  {
+    "disease": "Cardiomyopathy",
+    "aliases": ["enlarged heart", "weak heart muscle", "heart muscle disease", "dilated cardiomyopathy"],
+    "medicines": [
+      {
+        "name": "Lisinopril",
+        "category": "ACE Inhibitor",
+        "use": "Reduces heart strain and may improve heart function",
+        "side_effects": ["Dry cough", "Dizziness", "Headache"]
+      },
+      {
+        "name": "Carvedilol",
+        "category": "Beta-Blocker",
+        "use": "Slows heart rate and may improve ejection fraction over time",
+        "side_effects": ["Dizziness", "Fatigue", "Low blood pressure"]
+      },
+      {
+        "name": "Furosemide",
+        "category": "Loop Diuretic",
+        "use": "Reduces fluid overload and congestion symptoms",
+        "side_effects": ["Dehydration", "Low potassium", "Dizziness"]
+      },
+      {
+        "name": "Digoxin",
+        "category": "Cardiac Glycoside",
+        "use": "Strengthens heart contractions in dilated cardiomyopathy",
+        "side_effects": ["Nausea", "Visual disturbances", "Irregular heartbeat"]
+      }
+    ]
+  },
+  {
+    "disease": "Valve Disease",
+    "aliases": ["heart valve disease", "mitral valve disease", "aortic valve disease", "valve stenosis", "valve regurgitation", "leaky valve"],
+    "medicines": [
+      {
+        "name": "Warfarin",
+        "category": "Anticoagulant",
+        "use": "Prevents blood clots, especially with mechanical valves",
+        "side_effects": ["Bleeding risk", "Requires regular blood tests", "Bruising"]
+      },
+      {
+        "name": "Furosemide",
+        "category": "Loop Diuretic",
+        "use": "Reduces fluid buildup from valve dysfunction",
+        "side_effects": ["Dehydration", "Low potassium", "Dizziness"]
+      },
+      {
+        "name": "Metoprolol",
+        "category": "Beta-Blocker",
+        "use": "Controls heart rate to reduce strain on damaged valves",
+        "side_effects": ["Fatigue", "Cold hands", "Dizziness"]
+      }
+    ]
+  },
+  {
+    "disease": "Cardiac Arrest Recovery",
+    "aliases": ["post cardiac arrest", "after cardiac arrest", "survived cardiac arrest", "sudden cardiac arrest"],
+    "medicines": [
+      {
+        "name": "Amiodarone",
+        "category": "Antiarrhythmic",
+        "use": "Prevents life-threatening arrhythmias from recurring",
+        "side_effects": ["Thyroid problems", "Lung toxicity", "Skin sensitivity"]
+      },
+      {
+        "name": "Metoprolol",
+        "category": "Beta-Blocker",
+        "use": "Reduces risk of recurrent cardiac arrest",
+        "side_effects": ["Fatigue", "Cold hands", "Dizziness"]
+      },
+      {
+        "name": "Lisinopril",
+        "category": "ACE Inhibitor",
+        "use": "Supports heart recovery and prevents remodelling",
+        "side_effects": ["Dry cough", "Dizziness", "Headache"]
+      },
+      {
+        "name": "Aspirin",
+        "category": "Antiplatelet",
+        "use": "Prevents clot formation in coronary arteries",
+        "side_effects": ["Stomach irritation", "Bleeding risk", "Bruising"]
+      }
+    ]
+  }
+]

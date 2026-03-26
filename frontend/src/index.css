@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f1225 0%, #1a1d54 50%, #0f1225 100%);
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.05);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.15);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.25);
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .glass-card-solid {
+    @apply bg-cardio-900/60 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-cardio-600 to-cardio-500 
+           text-white font-semibold rounded-xl 
+           hover:from-cardio-500 hover:to-cardio-400 
+           transition-all duration-300 
+           shadow-lg shadow-cardio-600/25
+           active:scale-95;
+  }
+
+  .risk-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full 
+           text-xs font-semibold uppercase tracking-wider;
+  }
+
+  .risk-badge-low {
+    @apply risk-badge bg-emerald-500/20 text-emerald-400 border border-emerald-500/30;
+  }
+  .risk-badge-moderate {
+    @apply risk-badge bg-amber-500/20 text-amber-400 border border-amber-500/30;
+  }
+  .risk-badge-high {
+    @apply risk-badge bg-red-500/20 text-red-400 border border-red-500/30;
+  }
+
+  /* Medicine Cards */
+  .medicine-card {
+    @apply bg-white/[0.04] backdrop-blur-xl border border-white/10 rounded-2xl 
+           hover:bg-white/[0.07] hover:border-white/20 transition-all duration-300;
+  }
+
+  .medicine-badge {
+    @apply px-1.5 py-0.5 rounded-md bg-white/10 text-[9px] font-bold text-white/40 uppercase tracking-tighter;
+  }
+
+  .disclaimer-banner {
+    @apply p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/20 shadow-lg shadow-amber-500/5;
+  }
+
+  /* Voice/Mic Pulse */
+  .voice-pulse-ring {
+    animation: voiceRing 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  @keyframes voiceRing {
+    0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+  }
+
+  /* Voice Waves */
+  .voice-wave {
+    @apply flex items-end gap-0.5 h-4;
+  }
+  .voice-wave span {
+    @apply w-0.5 bg-cardio-400 rounded-full animate-bounce;
+    animation-duration: 0.8s;
+  }
+  .voice-wave span:nth-child(2) { animation-delay: 0.1s; }
+  .voice-wave span:nth-child(3) { animation-delay: 0.2s; }
+  .voice-wave span:nth-child(4) { animation-delay: 0.3s; }
+  .voice-wave span:nth-child(5) { animation-delay: 0.4s; }
+
+  /* ECG Line */
+  .ecg-line {
+    stroke-dasharray: 240;
+    stroke-dashoffset: 240;
+    animation: ecgFlow 2s linear infinite;
+  }
+
+  /* Particle Background */
+  .particle-bg {
+    @apply fixed inset-0 pointer-events-none z-0 overflow-hidden;
+  }
+  .particle {
+    @apply absolute w-1 h-1 bg-white/10 rounded-full animate-float-slow;
+    top: 100%;
+  }
+
+  /* Utility */
+  .animate-slide-up {
+    @apply animate-[slideUp_0.3s_ease-out];
+  }
+}
+
+/* Print Overrides */
+@media print {
+  body { background: white !important; }
+  .particle-bg, header, form, aside, button { display: none !important; }
+  .max-w-7xl { max-width: 100% !important; margin: 0 !important; }
+}
