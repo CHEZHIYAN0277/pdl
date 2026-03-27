@@ -192,9 +192,9 @@ def _compute_embeddings():
 def _keyword_score(query: str, text: str) -> float:
     """Simple word-overlap similarity for fallback mode."""
     q_words = set(query.lower().split())
-    t_words = set(text.lower().split())
     if not q_words:
         return 0.0
+    t_words = set(text.lower().split())
     return len(q_words & t_words) / len(q_words)
 
 

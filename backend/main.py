@@ -15,9 +15,10 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from dotenv import load_dotenv
 
 from risk_engine import calculate_risk, apply_demographic_adjustment, ESCALATION_MESSAGE, SYMPTOM_LOOKUP
-from rag import retrieve_context
+from rag_service import retrieve_context
 from guardrails import filter_response
 from medicine_engine import (
     lookup_medicines,
@@ -29,6 +30,7 @@ from medicine_engine import (
 # ---------------------------------------------------------------------------
 # OpenAI (optional - mock if no key)
 # ---------------------------------------------------------------------------
+load_dotenv()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 USE_LLM = bool(OPENAI_API_KEY)
 
@@ -202,6 +204,8 @@ def _extract_symptoms_mock(user_input: str) -> list[str]:
         "lost consciousness": "loss of consciousness",
         "blacked out": "loss of consciousness",
         "heart is racing": "heart racing",
+        "heart has been racing": "heart racing",
+        "heart was racing": "heart racing",
         "heart beats fast": "heart racing",
         "heart pounding": "heart racing",
         "fast heartbeat": "rapid pulse",
@@ -222,6 +226,8 @@ def _extract_symptoms_mock(user_input: str) -> list[str]:
         "little tired": "mild tiredness",
         "mildly tired": "mild tiredness",
         "swollen legs": "leg swelling",
+        "legs are swelling": "leg swelling",
+        "legs swelling": "leg swelling",
         "swollen feet": "swollen ankles",
         "ankles swollen": "swollen ankles",
         "feet swollen": "swollen ankles",
@@ -233,6 +239,7 @@ def _extract_symptoms_mock(user_input: str) -> list[str]:
         "coughing blood": "coughing up blood",
         "cough blood": "coughing up blood",
         "skin turning blue": "bluish skin",
+        "skin is turning blue": "bluish skin",
         "blue skin": "bluish skin",
         "blue lips": "bluish skin",
         "jaw hurts": "jaw pain",
@@ -376,11 +383,13 @@ async def triage(request: TriageRequest):
     adjusted_score, adjusted_contributors = apply_demographic_adjustment(
         risk_result["score"], risk_result["risk_contributors"], profile_dict
     )
-    # Re-determine risk level with adjusted score
+    # Re-determine risk level with adjusted score (full re-evaluation)
     if adjusted_score >= 7:
         risk_result["risk_level"] = "High"
     elif adjusted_score >= 3:
         risk_result["risk_level"] = "Moderate"
+    else:
+        risk_result["risk_level"] = "Low"
     risk_result["score"] = adjusted_score
     risk_result["risk_contributors"] = adjusted_contributors
     risk_result["escalation"] = risk_result["risk_level"] == "High" or risk_result["red_flag_triggered"]

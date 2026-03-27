@@ -92,7 +92,7 @@ def apply_demographic_adjustment(
     extra_contributors = list(risk_contributors)
 
     age = profile.get("age")
-    gender = profile.get("gender", "").lower()
+    gender = (profile.get("gender") or "").lower()
 
     # Age + gender risk
     if age and isinstance(age, (int, float)):

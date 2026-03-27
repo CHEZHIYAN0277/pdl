@@ -4,6 +4,12 @@ export default {
         "./index.html",
         "./src/**/*.{js,ts,jsx,tsx}",
     ],
+    safelist: [
+        // Dynamically interpolated in App.jsx sidebar tabs
+        'text-cardio-400', 'border-cardio-400', 'bg-cardio-400/5',
+        'text-violet-400', 'border-violet-400', 'bg-violet-400/5',
+        'text-cyan-400', 'border-cyan-400', 'bg-cyan-400/5',
+    ],
     theme: {
         extend: {
             colors: {
